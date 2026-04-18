@@ -16,8 +16,8 @@ Together the two skills turn a git branch into the handoff medium: no tarballs, 
 Add the marketplace, then install the plugin:
 
 ```
-/plugin marketplace add <github-username>/claude-skills
-/plugin install claude-skills@<github-username>-claude-skills
+/plugin marketplace add canyugs/claude-skills
+/plugin install claude-skills@canyugs
 ```
 
 Once installed, the skills show up as `claude-skills:handoff-push` and `claude-skills:handoff-pull` in your Claude Code session. They also trigger on natural-language requests like "handoff this session" or "pick up the handoff".

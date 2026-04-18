@@ -1,0 +1,16 @@
+{
+  "name": "canyugs",
+  "owner": {
+    "name": "Can Yu"
+  },
+  "metadata": {
+    "description": "Can Yu's personal Claude Code skills."
+  },
+  "plugins": [
+    {
+      "name": "claude-skills",
+      "source": "./",
+      "description": "Git-branch-based session handoff (handoff-push / handoff-pull)."
+    }
+  ]
+}
