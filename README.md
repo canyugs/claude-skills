@@ -35,7 +35,7 @@ claude --plugin-dir /path/to/claude-skills
 > handoff this session
 
 # Claude creates handoff/<topic> branch, writes .handoff/notes.md,
-# commits, pushes, and prints resume instructions.
+# commits, pushes, and prints pickup instructions.
 
 # On the other machine (or in a new session):
 $ git fetch && git checkout handoff/<topic>
@@ -44,6 +44,12 @@ $ claude
 
 # Claude reads .handoff/notes.md and briefs you on current state.
 ```
+
+For the full walkthrough (invocation phrases, `.handoff/notes.md` schema, lifecycle, tips), see [docs/usage.md](./docs/usage.md).
+
+## Testing
+
+See [docs/testing.md](./docs/testing.md) for install verification, smoke-test recipes, and the end-to-end validation checklist.
 
 ## What handoff does NOT do
 
